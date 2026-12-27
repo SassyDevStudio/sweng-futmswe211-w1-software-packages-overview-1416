@@ -28,7 +28,6 @@ The following are common applications used by technology students:
 14. XAMPP
 15. Figma
 
-*Note: This is a suggested list. Confirm which applications are actually installed before presenting it as the student's computer inventory.*
 
 ## 3. Software Classification
 
